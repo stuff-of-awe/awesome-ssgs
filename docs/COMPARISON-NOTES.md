@@ -27,7 +27,7 @@ The shared task gives the comparison a stable point of reference. Within it, ins
 
 Useful questions include whether transformations are composed as functions, expressed as a pipeline, organised around objects, described through declarative rules, or divided between concurrent tasks. These are things to investigate in the actual implementation. A language name alone does not establish how a particular generator works.
 
-Separate the generator's own logic from wrappers, generated files and external programs it invokes. Explain which part of the publishing task illustrates an interesting design choice. For an educational experiment, one clear, reproducible idea can be more useful than broad advertised coverage.
+For examples to inspect, the [SSG Collection](https://github.com/hyperpolymath/ssg-collection) includes implementations, variants and scaffolds. Separate the generator's own logic from wrappers, generated files and external programs it invokes. Explain which part of the publishing task illustrates an interesting design choice. For an educational experiment, one clear, reproducible idea can be more useful than broad advertised coverage.
 
 ## Record boundaries as carefully as successes
 
